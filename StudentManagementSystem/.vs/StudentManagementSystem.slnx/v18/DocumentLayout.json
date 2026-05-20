@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EDF9F7D9-123C-4AEF-BE2B-04DFB7EEF0D6}|proj1\\proj1.csproj|c:\\users\\sheik\\onedrive\\documents\\backend\\studentmanagementsystem\\studentmanagementsystem\\proj1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDF9F7D9-123C-4AEF-BE2B-04DFB7EEF0D6}|proj1\\proj1.csproj|solutionrelative:proj1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|c:\\users\\sheik\\onedrive\\documents\\backend\\studentmanagementsystem\\studentmanagementsystem\\proj1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|solutionrelative:proj1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|c:\\users\\sheik\\onedrive\\documents\\backend\\studentmanagementsystem\\studentmanagementsystem\\proj1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|solutionrelative:proj1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|c:\\users\\sheik\\onedrive\\documents\\backend\\studentmanagementsystem\\studentmanagementsystem\\proj1\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|solutionrelative:proj1\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|c:\\users\\sheik\\onedrive\\documents\\backend\\studentmanagementsystem\\studentmanagementsystem\\proj1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|solutionrelative:proj1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|c:\\users\\sheik\\onedrive\\documents\\backend\\studentmanagementsystem\\studentmanagementsystem\\proj1\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4422F701-5594-376E-AA07-BA6673742B99}|proj1\\proj1.csproj|solutionrelative:proj1\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,6 +35,58 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\proj1\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "proj1\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\proj1\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "proj1\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T04:25:15.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\proj1\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "proj1\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\proj1\\Models\\Course.cs",
+              "RelativeToolTip": "proj1\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T04:24:39.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\proj1\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "proj1\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\proj1\\Models\\Student.cs",
+              "RelativeToolTip": "proj1\\Models\\Student.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T04:24:09.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\proj1\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "proj1\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\proj1\\Models\\Department.cs",
+              "RelativeToolTip": "proj1\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T04:23:22.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\sheik\\OneDrive\\Documents\\Backend\\StudentManagementSystem\\StudentManagementSystem\\proj1\\Program.cs",
               "RelativeDocumentMoniker": "proj1\\Program.cs",
